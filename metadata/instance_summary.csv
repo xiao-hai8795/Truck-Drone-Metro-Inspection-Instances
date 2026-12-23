@@ -1,0 +1,40 @@
+instance_id,city,instance_type,size_group,parent_id,portals,lines,required_edges,max_teams,file
+FN01,Dubai,full,small,,20,1,19,5,instances/full_networks/FN01_Dubai.json
+FN02,Nantong,full,small,,44,2,42,5,instances/full_networks/FN02_Nantong.json
+FN03,Changzhou,full,small,,44,2,42,5,instances/full_networks/FN03_Changzhou.json
+FN04,Taiyuan,full,small,,47,2,45,5,instances/full_networks/FN04_Taiyuan.json
+FN05,Bangkok,full,small,,54,2,52,5,instances/full_networks/FN05_Bangkok.json
+FN06,Shijiazhuang,full,medium,,63,3,60,17,instances/full_networks/FN06_Shijiazhuang.json
+FN07,Kuala Lumpur,full,medium,,65,2,63,17,instances/full_networks/FN07_Kuala_Lumpur.json
+FN08,Washington DC,full,medium,,70,3,67,17,instances/full_networks/FN08_Washington_DC.json
+FN09,Xuzhou,full,medium,,76,4,72,17,instances/full_networks/FN09_Xuzhou.json
+FN10,Harbin,full,medium,,78,3,75,17,instances/full_networks/FN10_Harbin.json
+FN11,Sao Paulo,full,medium,,89,6,83,17,instances/full_networks/FN11_Sao_Paulo.json
+FN12,Wuxi,full,medium,,87,4,83,17,instances/full_networks/FN12_Wuxi.json
+FN13,Guiyang,full,medium,,86,3,83,17,instances/full_networks/FN13_Guiyang.json
+FN14,Brussels,full,medium,,94,4,90,17,instances/full_networks/FN14_Brussels.json
+FN15,Xiamen,full,medium,,94,4,90,17,instances/full_networks/FN15_Xiamen.json
+FN16,Foshan,full,medium,,106,4,102,17,instances/full_networks/FN16_Foshan.json
+FN17,Hamburg,full,medium,,106,4,102,17,instances/full_networks/FN17_Hamburg.json
+FN18,Milan,full,medium,,122,5,117,17,instances/full_networks/FN18_Milan.json
+FN19,Istanbul,full,large,,158,10,148,20,instances/full_networks/FN19_Istanbul.json
+FN20,Shenyang,full,large,,159,6,153,20,instances/full_networks/FN20_Shenyang.json
+FN21,Munich,full,large,,162,8,154,20,instances/full_networks/FN21_Munich.json
+FN22,Changchun,full,large,,167,8,159,20,instances/full_networks/FN22_Changchun.json
+FN23,Singapore,full,large,,182,7,175,20,instances/full_networks/FN23_Singapore.json
+FN24,Chicago,full,large,,183,8,175,20,instances/full_networks/FN24_Chicago.json
+SN01-04,Hamburg,subnet,,FN17,6,2,4,2,instances/subnetworks/SN01-04.json
+SN02-04,Istanbul,subnet,,FN19,6,2,4,2,instances/subnetworks/SN02-04.json
+SN03-05,Kuala Lumpur,subnet,,FN07,7,2,5,2,instances/subnetworks/SN03-05.json
+SN04-05,Istanbul,subnet,,FN19,9,4,5,2,instances/subnetworks/SN04-05.json
+SN05-06,Guiyang,subnet,,FN13,8,2,6,2,instances/subnetworks/SN05-06.json
+SN06-08,Guiyang,subnet,,FN13,10,2,8,2,instances/subnetworks/SN06-08.json
+SN07-10,Wuxi,subnet,,FN12,12,2,10,2,instances/subnetworks/SN07-10.json
+SN08-15,Milan,subnet,,FN18,17,2,15,2,instances/subnetworks/SN08-15.json
+SN09-15,Shenyang,subnet,,FN20,19,4,15,2,instances/subnetworks/SN09-15.json
+SN10-18,Brussels,subnet,,FN14,20,2,18,2,instances/subnetworks/SN10-18.json
+SN11-08,Sao Paulo,subnet,,FN11,12,4,8,2,instances/subnetworks/SN11-08.json
+SN12-10,Foshan,subnet,,FN16,14,4,10,2,instances/subnetworks/SN12-10.json
+SN13-12,Nantong,subnet,,FN02,14,2,12,2,instances/subnetworks/SN13-12.json
+SN14-12,Changchun,subnet,,FN22,16,4,12,2,instances/subnetworks/SN14-12.json
+SN15-18,Munich,subnet,,FN21,22,4,18,2,instances/subnetworks/SN15-18.json

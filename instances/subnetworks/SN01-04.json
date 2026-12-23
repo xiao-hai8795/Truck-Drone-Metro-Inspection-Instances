@@ -1,0 +1,53 @@
+{
+  "schema_version": "2.0",
+  "instance_id": "SN01-04",
+  "instance_type": "subnet",
+  "parent_id": "FN17",
+  "num_portals": 6,
+  "num_required_edges": 4,
+  "max_teams": 2,
+  "depot": 0,
+  "parameters": {
+    "tlimit": 150,
+    "emax": 473.76,
+    "v_truck": 0.75,
+    "v_fly": 0.6,
+    "v_ins": 0.3,
+    "t_launch": 3.0,
+    "t_in": 2.0,
+    "t_out": 3.0,
+    "t_recovery": 5.0,
+    "e_in": 26.0,
+    "e_out": 42.0,
+    "r_fly": 13.0,
+    "r_ins": 16.0,
+    "r_hover": 14.0,
+    "c_pair": 40.0,
+    "c_dist": 0.78,
+    "c_energy": 0.02
+  },
+  "nodes": [
+    {"id": 0, "line": null, "site": null, "parent_node": 0},
+    {"id": 1, "line": 1, "site": 1, "parent_node": 22},
+    {"id": 2, "line": 1, "site": 2, "parent_node": 23},
+    {"id": 3, "line": 1, "site": 3, "parent_node": 24},
+    {"id": 4, "line": 2, "site": 4, "parent_node": 42},
+    {"id": 5, "line": 2, "site": 5, "parent_node": 43},
+    {"id": 6, "line": 2, "site": 6, "parent_node": 44}
+  ],
+  "edges": [
+    {"id": 1, "u": 1, "v": 2, "km": 1.2737766072236614, "required": true},
+    {"id": 2, "u": 2, "v": 3, "km": 0.9684195816714654, "required": true},
+    {"id": 3, "u": 4, "v": 5, "km": 0.7615284856674498, "required": true},
+    {"id": 4, "u": 5, "v": 6, "km": 0.8141361277087124, "required": true}
+  ],
+  "ground_km": [
+    [0.0, 8.725, 14.788, 14.135, 3.461, 3.607, 3.227],
+    [9.132, 0.0, 1.604, 2.678, 5.643, 6.004, 6.469],
+    [10.852, 1.548, 0.0, 1.074, 7.363, 7.948, 7.627],
+    [14.663, 2.622, 1.074, 0.0, 11.029, 11.81, 12.25],
+    [3.812, 5.457, 11.519, 10.867, 0.0, 0.768, 1.598],
+    [3.53, 6.036, 12.098, 11.446, 1.034, 0.0, 0.83],
+    [3.517, 6.491, 12.554, 11.902, 1.596, 1.794, 0.0]
+  ]
+}
